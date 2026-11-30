@@ -45,6 +45,9 @@ body {
 .brand-gradient-soft {
   background: linear-gradient(180deg, #eff6ed 0%, #dcead8 55%, #b7d2af 100%);
 }
+.brand-gradient-header {
+  background: linear-gradient(180deg, #dcebd7 0%, #bfd9b7 55%, #9fc296 100%);
+}
 .brand-text-gradient {
   background: linear-gradient(90deg, #6f9f68 0%, #8cbc84 100%);
   -webkit-background-clip: text;

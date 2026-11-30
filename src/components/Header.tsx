@@ -27,7 +27,7 @@ export default function Header({ page, onNavigate }: Props) {
 
   return (
     <header
-      className={`sticky top-0 z-50 bg-white transition-shadow duration-300 ${
+      className={`sticky top-0 z-50 brand-gradient-header transition-shadow duration-300 ${
         scrolled ? "shadow-[0_8px_30px_rgba(11,59,44,0.08)]" : "shadow-none"
       } border-b border-[#e6f0ea]`}
     >
@@ -39,7 +39,7 @@ export default function Header({ page, onNavigate }: Props) {
           aria-label="Special Events Channel — Home"
           className="shrink-0 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-[#8cbc84] focus-visible:ring-offset-2"
         >
-          <Logo />
+          <Logo variant="transparent" />
         </button>
 
         {/* Desktop nav */}
@@ -69,7 +69,7 @@ export default function Header({ page, onNavigate }: Props) {
           <button
             type="button"
             onClick={() => go("advertising")}
-            className="group ml-3 inline-flex items-center gap-1.5 rounded-full brand-gradient px-5 py-2.5 text-[14px] font-bold text-white shadow-[0_8px_20px_rgba(140,188,132,0.35)] transition-transform duration-200 hover:-translate-y-px hover:shadow-[0_10px_24px_rgba(140,188,132,0.45)] outline-none focus-visible:ring-2 focus-visible:ring-[#8cbc84] focus-visible:ring-offset-2"
+            className="group ml-3 inline-flex items-center gap-1.5 rounded-full bg-white px-5 py-2.5 text-[14px] font-bold text-[#0b3b2c] shadow-[0_8px_20px_rgba(7,42,31,0.18)] transition-transform duration-200 hover:-translate-y-px hover:shadow-[0_10px_24px_rgba(7,42,31,0.24)] outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2"
           >
             Advertise
             <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -94,7 +94,7 @@ export default function Header({ page, onNavigate }: Props) {
         <nav
           id="mobile-nav"
           aria-label="Mobile"
-          className="animate-menu-in border-t border-[#e6f0ea] bg-white px-4 pb-5 pt-3 lg:hidden"
+          className="animate-menu-in border-t border-white/20 brand-gradient-header px-4 pb-5 pt-3 lg:hidden"
         >
           <ul className="space-y-1">
             {NAV_ITEMS.map((item) => {
@@ -121,7 +121,7 @@ export default function Header({ page, onNavigate }: Props) {
           <button
             type="button"
             onClick={() => go("advertising")}
-            className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl brand-gradient px-5 py-3.5 text-[15px] font-bold text-white shadow-[0_8px_20px_rgba(140,188,132,0.3)] outline-none focus-visible:ring-2 focus-visible:ring-[#8cbc84] focus-visible:ring-offset-2"
+            className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-white px-5 py-3.5 text-[15px] font-bold text-[#0b3b2c] shadow-[0_8px_20px_rgba(7,42,31,0.18)] outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2"
           >
             Advertise With Us
             <ArrowUpRight className="h-4 w-4" />
